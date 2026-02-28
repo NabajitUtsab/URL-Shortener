@@ -23,7 +23,7 @@ public class UrlController {
 
         Url url = urlService.createShortUrl(urlRequest);
         SuccessResponse successResponse = SuccessResponse.builder().
-                shortUrl(url.getShortenUrl()).
+                shortUrl("http://localhost:8080/r/"+url.getShortenUrl()).
                 originalUrl(url.getOriginalUrl()).
                 expiresAt(url.getExpiresAt()).
                 build();
